@@ -20,3 +20,7 @@ You will see two cards:
 - **SimpleSettings** uses `useState` with two independent values.
 - **AdvancedSettings** uses `useReducer` with a single settings object and
   a reducer that handles different actions.
+
+## Verify the application
+
+<img width="937" height="554" alt="image" src="https://github.com/user-attachments/assets/d0299908-9344-4c2e-b047-c8bdd5f3c60a" />
